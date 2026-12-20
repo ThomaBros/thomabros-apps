@@ -1,0 +1,11 @@
+# ThomaBros apps
+
+Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.uk/coding
+
+| App | File |
+|---|---|
+| CO-Document Scanner 1.1.0 | coscanner/CO-DocumentScanner-1.1.0.apk |
+| CO-Downloader 1.1.0 | codownloader/CO-Downloader-1.1.0.apk ([source code](https://github.com/ThomaBros/co-downloader), GPL-3.0) |
+| CO-Food Scanner 1.2 | foodscanner/CO-FoodScanner-1.2.apk |
+
+Install: download the APK on your Android phone, open it, allow "install from this source" if asked, then tap Install.
