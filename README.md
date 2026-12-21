@@ -6,7 +6,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 |---|---|
 | CO-Document Scanner 1.2.0 | coscanner/CO-DocumentScanner-1.2.0.apk |
 | CO-Downloader 1.1.4 | codownloader/CO-Downloader-1.1.4.apk ([source code](https://github.com/ThomaBros/co-downloader), GPL-3.0) |
-| READ it to me LOUD 0.2.4 (updates itself, Android 8+) | readittome/ReadItToMeLoud-0.2.4.apk |
+| READ it to me LOUD 0.3.0 (updates itself, Android 8+) | readittome/ReadItToMeLoud-0.3.0.apk |
+| READ it to me LOUD 0.2.4 (old version) | readittome/ReadItToMeLoud-0.2.4.apk |
 | READ it to me LOUD 0.2.3 (old version) | readittome/ReadItToMeLoud-0.2.3.apk |
 | READ it to me LOUD 0.2.2 (old version) | readittome/ReadItToMeLoud-0.2.2.apk |
 | Read it to me 0.2.0 (old name, old version) | readittome/ReadItToMe-0.2.0.apk |
