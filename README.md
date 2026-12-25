@@ -28,7 +28,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Food Scanner 2.0.1 (old version) | foodscanner/CO-FoodScanner-2.0.1.apk |
 | CO-Food Scanner 2.0.0 (old version) | foodscanner/CO-FoodScanner-2.0.0.apk |
 | CO-Food Scanner 1.2 (old) | foodscanner/CO-FoodScanner-1.2.apk |
-| CO-pdf reader 0.1.3 (updates itself, Android 8+) | pdfreader/CO-pdf-reader-0.1.3.apk |
+| CO-pdf reader 0.2.0 (reads yellow text aloud, updates itself, Android 8+) | pdfreader/CO-pdf-reader-0.2.0.apk |
+| CO-pdf reader 0.1.3 (old version) | pdfreader/CO-pdf-reader-0.1.3.apk |
 | PDF Reader 0.1.2 (old name, old version) | pdfreader/PDF-Reader-0.1.2.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
 | CO-kids monitor 0.2.0 (parent's phone + children's phones, updates itself, Android 8+) | cokidsmonitor/CO-kids-monitor-0.2.0.apk |
