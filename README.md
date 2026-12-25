@@ -29,5 +29,6 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Food Scanner 1.2 (old) | foodscanner/CO-FoodScanner-1.2.apk |
 | PDF Reader 0.1.1 (updates itself, Android 8+) | pdfreader/PDF-Reader-0.1.1.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
+| CO-kids monitor 0.1.0 (test version, updates itself, Android 8+) | cokidsmonitor/CO-kids-monitor-0.1.0.apk |
 
 Install: download the APK on your Android phone, open it, allow "install from this source" if asked, then tap Install.
