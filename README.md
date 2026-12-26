@@ -40,7 +40,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-pdf reader 0.1.3 (old version) | pdfreader/CO-pdf-reader-0.1.3.apk |
 | PDF Reader 0.1.2 (old name, old version) | pdfreader/PDF-Reader-0.1.2.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
-| CO-kids monitor 0.4.2 (areas on the map, SOS photos, updates itself) | cokidsmonitor/CO-kids-monitor-0.4.2.apk |
+| CO-kids monitor 0.4.3 (one screen time per child, chores, number pad on the lock screen) | cokidsmonitor/CO-kids-monitor-0.4.3.apk |
+| CO-kids monitor 0.4.2 (old version) | cokidsmonitor/CO-kids-monitor-0.4.2.apk |
 | CO-kids monitor 0.4.0 (old version) | cokidsmonitor/CO-kids-monitor-0.4.0.apk |
 | CO-kids monitor 0.3.2 (old version) | cokidsmonitor/CO-kids-monitor-0.3.2.apk |
 | CO-kids monitor 0.3.1 (old version, Android 8+) | cokidsmonitor/CO-kids-monitor-0.3.1.apk |
