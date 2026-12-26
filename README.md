@@ -40,7 +40,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-pdf reader 0.1.3 (old version) | pdfreader/CO-pdf-reader-0.1.3.apk |
 | PDF Reader 0.1.2 (old name, old version) | pdfreader/PDF-Reader-0.1.2.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
-| CO-kids monitor 0.4.3 (one screen time per child, chores, number pad on the lock screen) | cokidsmonitor/CO-kids-monitor-0.4.3.apk |
+| CO-kids monitor 0.4.4 (family clock with alarms, timers and turns; calls, camera, SOS and chat always work) | cokidsmonitor/CO-kids-monitor-0.4.4.apk |
+| CO-kids monitor 0.4.3 (old version) | cokidsmonitor/CO-kids-monitor-0.4.3.apk |
 | CO-kids monitor 0.4.2 (old version) | cokidsmonitor/CO-kids-monitor-0.4.2.apk |
 | CO-kids monitor 0.4.0 (old version) | cokidsmonitor/CO-kids-monitor-0.4.0.apk |
 | CO-kids monitor 0.3.2 (old version) | cokidsmonitor/CO-kids-monitor-0.3.2.apk |
@@ -48,7 +49,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-kids monitor 0.3.0 (old version) | cokidsmonitor/CO-kids-monitor-0.3.0.apk |
 | CO-kids monitor 0.2.0 (old version) | cokidsmonitor/CO-kids-monitor-0.2.0.apk |
 | CO-kids monitor 0.1.0 (old version, one phone) | cokidsmonitor/CO-kids-monitor-0.1.0.apk |
-| CO-car scanner 0.3.0 (now for Android 5.1 and newer, refuses extra cookies by itself, updates itself) | carscanner/CO-car-scanner-0.3.0.apk |
+| CO-car scanner 0.4.0 (results in green, orange and red, insurance for every plate, all MOT tests with mileage and notes) | carscanner/CO-car-scanner-0.4.0.apk |
+| CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
 | thomabros-MANAGER 0.1.0 (tick the apps you want on your phone, updates itself, Android 5.1+) | manager/thomabros-MANAGER-0.1.0.apk |
 
