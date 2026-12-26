@@ -26,7 +26,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | READ it to me LOUD 0.2.3 (old version) | readittome/ReadItToMeLoud-0.2.3.apk |
 | READ it to me LOUD 0.2.2 (old version) | readittome/ReadItToMeLoud-0.2.2.apk |
 | Read it to me 0.2.0 (old name, old version) | readittome/ReadItToMe-0.2.0.apk |
-| CO-Food Scanner 2.0.2 (updates itself, Android 9+) | foodscanner/CO-FoodScanner-2.0.2.apk |
+| CO-Food Scanner 2.1.0 (now for Android 5.1 and newer, safer barcode reading, updates itself) | foodscanner/CO-FoodScanner-2.1.0.apk |
+| CO-Food Scanner 2.0.2 (old version) | foodscanner/CO-FoodScanner-2.0.2.apk |
 | CO-Food Scanner 2.0.1 (old version) | foodscanner/CO-FoodScanner-2.0.1.apk |
 | CO-Food Scanner 2.0.0 (old version) | foodscanner/CO-FoodScanner-2.0.0.apk |
 | CO-Food Scanner 1.2 (old) | foodscanner/CO-FoodScanner-1.2.apk |
