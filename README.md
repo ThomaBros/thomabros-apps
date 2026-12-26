@@ -21,7 +21,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Warranty 0.3.0 (old version) | cowarranty/CO-Warranty-0.3.0.apk |
 | CO-Warranty 0.2.3 (old version) | cowarranty/CO-Warranty-0.2.3.apk |
 | CO-Warranty 0.2.0 (old version) | cowarranty/CO-Warranty-0.2.0.apk |
-| READ it to me LOUD 0.3.3 (updates itself) | readittome/ReadItToMeLoud-0.3.3.apk |
+| CO-Read it LOUD 0.3.4 (updates itself) | readittome/CO-Read-it-LOUD-0.3.4.apk |
+| READ it to me LOUD 0.3.3 (old version) | readittome/ReadItToMeLoud-0.3.3.apk |
 | READ it to me LOUD 0.3.2 (old version) | readittome/ReadItToMeLoud-0.3.2.apk |
 | READ it to me LOUD 0.3.1 (old version) | readittome/ReadItToMeLoud-0.3.1.apk |
 | READ it to me LOUD 0.3.0 (old version) | readittome/ReadItToMeLoud-0.3.0.apk |
