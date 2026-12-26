@@ -33,11 +33,13 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Food Scanner 2.0.1 (old version) | foodscanner/CO-FoodScanner-2.0.1.apk |
 | CO-Food Scanner 2.0.0 (old version) | foodscanner/CO-FoodScanner-2.0.0.apk |
 | CO-Food Scanner 1.2 (old) | foodscanner/CO-FoodScanner-1.2.apk |
-| CO-pdf reader 0.2.0 (reads yellow text aloud, updates itself, Android 8+) | pdfreader/CO-pdf-reader-0.2.0.apk |
+| CO-pdf reader 0.3.0 (now for Android 5.1 and newer, updates itself) | pdfreader/CO-pdf-reader-0.3.0.apk |
+| CO-pdf reader 0.2.0 (old version) | pdfreader/CO-pdf-reader-0.2.0.apk |
 | CO-pdf reader 0.1.3 (old version) | pdfreader/CO-pdf-reader-0.1.3.apk |
 | PDF Reader 0.1.2 (old name, old version) | pdfreader/PDF-Reader-0.1.2.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
-| CO-kids monitor 0.3.2 (now also for Android 5.1, updates itself, Android 5.1+) | cokidsmonitor/CO-kids-monitor-0.3.2.apk |
+| CO-kids monitor 0.4.0 (live map, unlock everything for 33 minutes, updates itself) | cokidsmonitor/CO-kids-monitor-0.4.0.apk |
+| CO-kids monitor 0.3.2 (old version) | cokidsmonitor/CO-kids-monitor-0.3.2.apk |
 | CO-kids monitor 0.3.1 (old version, Android 8+) | cokidsmonitor/CO-kids-monitor-0.3.1.apk |
 | CO-kids monitor 0.3.0 (old version) | cokidsmonitor/CO-kids-monitor-0.3.0.apk |
 | CO-kids monitor 0.2.0 (old version) | cokidsmonitor/CO-kids-monitor-0.2.0.apk |
