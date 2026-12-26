@@ -12,14 +12,16 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Downloader 1.1.6 (old version) | codownloader/CO-Downloader-1.1.6.apk |
 | CO-Downloader 1.1.5 (old version) | codownloader/CO-Downloader-1.1.5.apk |
 | CO-Downloader 1.1.4 (old version) | codownloader/CO-Downloader-1.1.4.apk |
-| CO-Warranty 0.3.4 (updates itself, Android 8+) | cowarranty/CO-Warranty-0.3.4.apk |
+| CO-Warranty 0.3.5 (updates itself) | cowarranty/CO-Warranty-0.3.5.apk |
+| CO-Warranty 0.3.4 (old version) | cowarranty/CO-Warranty-0.3.4.apk |
 | CO-Warranty 0.3.3 (old version) | cowarranty/CO-Warranty-0.3.3.apk |
 | CO-Warranty 0.3.2 (old version) | cowarranty/CO-Warranty-0.3.2.apk |
 | CO-Warranty 0.3.1 (old version) | cowarranty/CO-Warranty-0.3.1.apk |
 | CO-Warranty 0.3.0 (old version) | cowarranty/CO-Warranty-0.3.0.apk |
 | CO-Warranty 0.2.3 (old version) | cowarranty/CO-Warranty-0.2.3.apk |
 | CO-Warranty 0.2.0 (old version) | cowarranty/CO-Warranty-0.2.0.apk |
-| READ it to me LOUD 0.3.2 (updates itself, Android 8+) | readittome/ReadItToMeLoud-0.3.2.apk |
+| READ it to me LOUD 0.3.3 (updates itself) | readittome/ReadItToMeLoud-0.3.3.apk |
+| READ it to me LOUD 0.3.2 (old version) | readittome/ReadItToMeLoud-0.3.2.apk |
 | READ it to me LOUD 0.3.1 (old version) | readittome/ReadItToMeLoud-0.3.1.apk |
 | READ it to me LOUD 0.3.0 (old version) | readittome/ReadItToMeLoud-0.3.0.apk |
 | READ it to me LOUD 0.2.4 (old version) | readittome/ReadItToMeLoud-0.2.4.apk |
