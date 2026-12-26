@@ -4,7 +4,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 
 | App | File |
 |---|---|
-| CO-Document Scanner 1.2.2 | coscanner/CO-DocumentScanner-1.2.2.apk |
+| CO-Document Scanner 1.2.3 (now for Android 9 and newer, updates itself) | coscanner/CO-DocumentScanner-1.2.3.apk |
+| CO-Document Scanner 1.2.2 (old version) | coscanner/CO-DocumentScanner-1.2.2.apk |
 | CO-Document Scanner 1.2.1 (old version) | coscanner/CO-DocumentScanner-1.2.1.apk |
 | CO-Document Scanner 1.2.0 (old version) | coscanner/CO-DocumentScanner-1.2.0.apk |
 | CO-Downloader 1.2.0 (now for Android 5.1 and newer, updates itself) | codownloader/CO-Downloader-1.2.0.apk ([source code](https://github.com/ThomaBros/co-downloader), GPL-3.0) |
