@@ -44,7 +44,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-kids monitor 0.3.0 (old version) | cokidsmonitor/CO-kids-monitor-0.3.0.apk |
 | CO-kids monitor 0.2.0 (old version) | cokidsmonitor/CO-kids-monitor-0.2.0.apk |
 | CO-kids monitor 0.1.0 (old version, one phone) | cokidsmonitor/CO-kids-monitor-0.1.0.apk |
-| CO-car scanner 0.2.0 (UK number plate: the free official results load by themselves, updates itself, Android 8+) | carscanner/CO-car-scanner-0.2.0.apk |
+| CO-car scanner 0.3.0 (now for Android 5.1 and newer, refuses extra cookies by itself, updates itself) | carscanner/CO-car-scanner-0.3.0.apk |
+| CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
 | thomabros-MANAGER 0.1.0 (tick the apps you want on your phone, updates itself, Android 5.1+) | manager/thomabros-MANAGER-0.1.0.apk |
 
 Install: download the APK on your Android phone, open it, allow "install from this source" if asked, then tap Install.
