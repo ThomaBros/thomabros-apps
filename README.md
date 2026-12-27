@@ -54,6 +54,7 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
 | CO-layout lock 0.1.0 (the icons on your home screen stay where you put them, Android 5.1+) | layoutlock/CO-layout-lock-0.1.0.apk |
+| thomabros-APK MANAGER 0.3.1 (new name, was thomabros-MANAGER; numbers apk01, apk02..., Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.1.apk |
 | thomabros-MANAGER 0.3.0 (tick apps per linked phone, parent password, Android 5.1+) | manager/thomabros-MANAGER-0.3.0.apk |
 | thomabros-MANAGER 0.2.0 (one main phone updates all linked phones, Android 5.1+) | manager/thomabros-MANAGER-0.2.0.apk |
 | thomabros-MANAGER 0.1.2 (looks every 3 hours, Update all, Android 5.1+) | manager/thomabros-MANAGER-0.1.2.apk |
