@@ -61,6 +61,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | thomabros-GAMES ROOM 0.1.0 for Android (tick a game to download it, works without internet, updates itself, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.0.apk |
 | thomabros-GAMES ROOM 0.1.0 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.0.exe |
 | All 34 games as single apps, gme01 to gme34 (Android 9+; take the highest number, 1.0.1 and 1.1.1 fit phone screens better) | gamesroom/gme01-... to gme34-... |
+| CO-story2movie MAKER 0.1.0 (tell a story, your own PC makes the movie, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.1.0.apk |
+| CO-story2movie MAKER 0.1.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.1.0.exe |
 | thomabros-APK MANAGER 0.3.6 (help when Google Play Protect stops an install, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.6.apk |
 | thomabros-APK MANAGER 0.3.5 (its own new version shows on both pages, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.5.apk |
 | thomabros-APK MANAGER 0.3.4 (names for your phones, only the main phone unlinks, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.4.apk |
