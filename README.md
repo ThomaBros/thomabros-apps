@@ -52,6 +52,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-car scanner 0.4.0 (results in green, orange and red, insurance for every plate, all MOT tests with mileage and notes) | carscanner/CO-car-scanner-0.4.0.apk |
 | CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
+| CO-layout lock 0.1.0 (the icons on your home screen stay where you put them, Android 5.1+) | layoutlock/CO-layout-lock-0.1.0.apk |
+| thomabros-MANAGER 0.1.2 (looks every 3 hours, Update all, Android 5.1+) | manager/thomabros-MANAGER-0.1.2.apk |
 | thomabros-MANAGER 0.1.0 (tick the apps you want on your phone, updates itself, Android 5.1+) | manager/thomabros-MANAGER-0.1.0.apk |
 
 Install: download the APK on your Android phone, open it, allow "install from this source" if asked, then tap Install.
