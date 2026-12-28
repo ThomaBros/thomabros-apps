@@ -40,6 +40,7 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-pdf reader 0.1.3 (old version) | pdfreader/CO-pdf-reader-0.1.3.apk |
 | PDF Reader 0.1.2 (old name, old version) | pdfreader/PDF-Reader-0.1.2.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
+| CO-kids monitor 0.5.3 (Keep OPEN for each child until you lock it) | cokidsmonitor/CO-kids-monitor-0.5.3.apk |
 | CO-kids monitor 0.5.2 (new Today page, Lock in 15 min for one child or all) | cokidsmonitor/CO-kids-monitor-0.5.2.apk |
 | CO-kids monitor 0.5.1 (always-working apps on the locked screen, devices under each child, number pad at every password) | cokidsmonitor/CO-kids-monitor-0.5.1.apk |
 | CO-kids monitor 0.4.4 (old version) | cokidsmonitor/CO-kids-monitor-0.4.4.apk |
@@ -62,6 +63,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | thomabros-GAMES ROOM 0.1.0 for Android (tick a game to download it, works without internet, updates itself, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.0.apk |
 | thomabros-GAMES ROOM 0.1.0 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.0.exe |
 | All 34 games as single apps, gme01 to gme34 (Android 9+; take the highest number, 1.0.1 and 1.1.1 fit phone screens better) | gamesroom/gme01-... to gme34-... |
+| CO-story2movie MAKER 0.3.0 (many pictures, items, ready time, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.3.0.apk |
+| CO-story2movie MAKER 0.3.1 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.3.1.exe |
 | CO-story2movie MAKER 0.2.0 (tell a story, your own PC makes the movie, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.2.0.apk |
 | CO-story2movie MAKER 0.2.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.2.0.exe |
 | thomabros-APK MANAGER 0.3.6 (help when Google Play Protect stops an install, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.6.apk |
