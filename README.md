@@ -56,6 +56,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
 | CO-layout lock 0.1.0 (the icons on your home screen stay where you put them, Android 5.1+) | layoutlock/CO-layout-lock-0.1.0.apk |
+| thomabros-GAMES ROOM 0.1.4 for Android (75 games, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.4.apk |
+| thomabros-GAMES ROOM 0.1.4 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.4.exe |
 | thomabros-GAMES ROOM 0.1.3 for Android (game name on one row across, wider Play button, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.3.apk |
 | thomabros-GAMES ROOM 0.1.3 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.3.exe |
 | thomabros-GAMES ROOM 0.1.2 for Android (white controller icon, tick a game to download it, works without internet, updates itself, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.2.apk |
@@ -64,9 +66,13 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | thomabros-GAMES ROOM 0.1.1 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.1.exe |
 | thomabros-GAMES ROOM 0.1.0 for Android (tick a game to download it, works without internet, updates itself, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.0.apk |
 | thomabros-GAMES ROOM 0.1.0 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.0.exe |
-| All 34 games as single apps, gme01 to gme34 (Android 9+; take the highest number, 1.0.1 and 1.1.1 fit phone screens better) | gamesroom/gme01-... to gme34-... |
+| All 75 games as single apps, gme01 to gme75 (Android 9+; take the highest number) | gamesroom/gme01-... to gme75-... |
+| PlayStation Play Timer, GG Coach, Hook Helper, First Hello 1.0.0 (Android 9+) | gamesroom/playstation-play-timer-1.0.0.apk, gg-coach, hook-helper, first-hello |
+| Neon Rift 1.0.0 for Windows 10 and 11 | gamesroom/neon-rift-1.0.0.exe |
+| What Takes Room, AARON.EXE, Game Forge 1.0.1 for Windows 10 and 11 | windows/ |
 | CO-ltd sniffer 0.1.0 (public records of UK companies, people and addresses, Android 5.1+) | coltdsniffer/CO-ltd-sniffer-0.1.0.apk |
 | CO-story2movie MAKER 0.3.0 (many pictures, items, ready time, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.3.0.apk |
+| CO-story2movie MAKER 0.3.2 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.3.2.exe |
 | CO-story2movie MAKER 0.3.1 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.3.1.exe |
 | CO-story2movie MAKER 0.2.0 (tell a story, your own PC makes the movie, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.2.0.apk |
 | CO-story2movie MAKER 0.2.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.2.0.exe |
