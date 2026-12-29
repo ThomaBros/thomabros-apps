@@ -56,8 +56,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
 | CO-layout lock 0.1.0 (the icons on your home screen stay where you put them, Android 5.1+) | layoutlock/CO-layout-lock-0.1.0.apk |
-| thomabros-GAMES ROOM 0.1.4 for Android (75 games, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.4.apk |
-| thomabros-GAMES ROOM 0.1.4 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.4.exe |
+| thomabros-GAMES ROOM 0.1.5 for Android (75 games, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.5.apk |
+| thomabros-GAMES ROOM 0.1.5 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.5.exe |
 | thomabros-GAMES ROOM 0.1.3 for Android (game name on one row across, wider Play button, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.3.apk |
 | thomabros-GAMES ROOM 0.1.3 for Windows 10 and 11 | gamesroom/thomabros-GAMES-ROOM-0.1.3.exe |
 | thomabros-GAMES ROOM 0.1.2 for Android (white controller icon, tick a game to download it, works without internet, updates itself, Android 9+) | gamesroom/thomabros-GAMES-ROOM-0.1.2.apk |
@@ -77,7 +77,7 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-story2movie MAKER 0.3.1 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.3.1.exe |
 | CO-story2movie MAKER 0.2.0 (tell a story, your own PC makes the movie, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.2.0.apk |
 | CO-story2movie MAKER 0.2.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.2.0.exe |
-| thomabros-APK MANAGER 0.3.7 (Hide apps you do not want, Unhide brings them back, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.7.apk |
+| thomabros-APK MANAGER 0.3.9 (search, Share direct, total MB, Hide and Unhide, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.9.apk |
 | thomabros-APK MANAGER 0.3.6 (help when Google Play Protect stops an install, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.6.apk |
 | thomabros-APK MANAGER 0.3.5 (its own new version shows on both pages, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.5.apk |
 | thomabros-APK MANAGER 0.3.4 (names for your phones, only the main phone unlinks, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.4.apk |
