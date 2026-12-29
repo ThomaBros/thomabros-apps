@@ -70,7 +70,7 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | PlayStation Play Timer, GG Coach, Hook Helper, First Hello 1.0.0 (Android 9+) | gamesroom/playstation-play-timer-1.0.0.apk, gg-coach, hook-helper, first-hello |
 | Neon Rift 1.0.0 for Windows 10 and 11 | gamesroom/neon-rift-1.0.0.exe |
 | What Takes Room, AARON.EXE, Game Forge 1.0.1 for Windows 10 and 11 | windows/ |
-| CO-ltd sniffer 0.1.0 (public records of UK companies, people and addresses, Android 5.1+) | coltdsniffer/CO-ltd-sniffer-0.1.0.apk |
+| CO-ltd sniffer 0.2.0 (public records of UK companies, people and addresses, suggests addresses, Android 5.1+) | coltdsniffer/CO-ltd-sniffer-0.2.0.apk |
 | dashboardEDGE 1.0.0 (market clock and news, opens with a private code, Android 8+ and Windows 10 or 11) | dashboardedge/, windows/ |
 | CO-story2movie MAKER 0.3.0 (many pictures, items, ready time, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.3.0.apk |
 | CO-story2movie MAKER 0.3.2 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.3.2.exe |
