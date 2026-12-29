@@ -74,7 +74,6 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | dashboardEDGE 1.0.0 (market clock and news, opens with a private code, Android 8+ and Windows 10 or 11) | dashboardedge/, windows/ |
 | CO-story2movie MAKER 0.4.0 (many pictures, items, ready time, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.4.0.apk |
 | CO-story2movie MAKER 0.4.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.4.0.exe |
-| CO-story2movie MAKER 0.4.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.4.0.exe |
 | CO-story2movie MAKER 0.2.0 (tell a story, your own PC makes the movie, Android 5.1+) | story2movie/CO-story2movie-MAKER-0.2.0.apk |
 | CO-story2movie MAKER 0.2.0 for Windows 10 and 11 | story2movie/CO-story2movie-MAKER-0.2.0.exe |
 | thomabros-APK MANAGER 0.3.9 (search, Share direct, total MB, Hide and Unhide, Android 5.1+) | manager/thomabros-APK-MANAGER-0.3.9.apk |
