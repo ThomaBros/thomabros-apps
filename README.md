@@ -55,7 +55,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-kids monitor 0.3.0 (old version) | cokidsmonitor/CO-kids-monitor-0.3.0.apk |
 | CO-kids monitor 0.2.0 (old version) | cokidsmonitor/CO-kids-monitor-0.2.0.apk |
 | CO-kids monitor 0.1.0 (old version, one phone) | cokidsmonitor/CO-kids-monitor-0.1.0.apk |
-| CO-car scanner 0.4.0 (results in green, orange and red, insurance for every plate, all MOT tests with mileage and notes) | carscanner/CO-car-scanner-0.4.0.apk |
+| CO-car scanner 0.4.1 (results in green, orange and red, insurance for every plate, all MOT tests with mileage and notes) | carscanner/CO-car-scanner-0.4.1.apk |
+| CO-car scanner 0.4.0 (old version) | carscanner/CO-car-scanner-0.4.0.apk |
 | CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
 | CO-layout lock 0.1.0 (the icons on your home screen stay where you put them, Android 5.1+) | layoutlock/CO-layout-lock-0.1.0.apk |
