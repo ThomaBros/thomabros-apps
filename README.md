@@ -8,7 +8,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Document Scanner 1.2.2 (old version) | coscanner/CO-DocumentScanner-1.2.2.apk |
 | CO-Document Scanner 1.2.1 (old version) | coscanner/CO-DocumentScanner-1.2.1.apk |
 | CO-Document Scanner 1.2.0 (old version) | coscanner/CO-DocumentScanner-1.2.0.apk |
-| CO-Downloader 1.2.2 (Android 5.1 and newer, updates itself) | codownloader/CO-Downloader-1.2.2.apk ([source code](https://github.com/ThomaBros/co-downloader), GPL-3.0) |
+| CO-Downloader 1.2.3 (Android 5.1 and newer, updates itself, How to use it in the settings) | codownloader/CO-Downloader-1.2.3.apk ([source code](https://github.com/ThomaBros/co-downloader), GPL-3.0) |
+| CO-Downloader 1.2.2 (old version) | codownloader/CO-Downloader-1.2.2.apk ([source code](https://github.com/ThomaBros/co-downloader), GPL-3.0) |
 | CO-Downloader 1.2.1 (old version) | codownloader/CO-Downloader-1.2.1.apk |
 | CO-Downloader 1.2.0 (old version) | codownloader/CO-Downloader-1.2.0.apk |
 | CO-Downloader 1.1.6 (old version) | codownloader/CO-Downloader-1.1.6.apk |
@@ -31,19 +32,22 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | READ it to me LOUD 0.2.3 (old version) | readittome/ReadItToMeLoud-0.2.3.apk |
 | READ it to me LOUD 0.2.2 (old version) | readittome/ReadItToMeLoud-0.2.2.apk |
 | Read it to me 0.2.0 (old name, old version) | readittome/ReadItToMe-0.2.0.apk |
-| CO-Food Scanner 2.1.0 (now for Android 5.1 and newer, safer barcode reading, updates itself) | foodscanner/CO-FoodScanner-2.1.0.apk |
+| CO-Food Scanner 2.1.1 (How to use it in the settings) | foodscanner/CO-FoodScanner-2.1.1.apk |
+| CO-Food Scanner 2.1.0 (old version) | foodscanner/CO-FoodScanner-2.1.0.apk |
 | CO-Food Scanner 2.0.2 (old version) | foodscanner/CO-FoodScanner-2.0.2.apk |
 | CO-Food Scanner 2.0.1 (old version) | foodscanner/CO-FoodScanner-2.0.1.apk |
 | CO-Food Scanner 2.0.0 (old version) | foodscanner/CO-FoodScanner-2.0.0.apk |
 | CO-Food Scanner 1.2 (old) | foodscanner/CO-FoodScanner-1.2.apk |
-| CO-pdf reader 0.5.0 (male or female voice, slow, normal or fast, on the reading bar) | pdfreader/CO-pdf-reader-0.5.0.apk |
+| CO-pdf reader 0.5.1 (How to use it on the first page and in the menu) | pdfreader/CO-pdf-reader-0.5.1.apk |
+| CO-pdf reader 0.5.0 (old version) | pdfreader/CO-pdf-reader-0.5.0.apk |
 | CO-pdf reader 0.4.0 (reads the whole book aloud, English and Polish) | pdfreader/CO-pdf-reader-0.4.0.apk |
 | CO-pdf reader 0.3.0 (now for Android 5.1 and newer, updates itself) | pdfreader/CO-pdf-reader-0.3.0.apk |
 | CO-pdf reader 0.2.0 (old version) | pdfreader/CO-pdf-reader-0.2.0.apk |
 | CO-pdf reader 0.1.3 (old version) | pdfreader/CO-pdf-reader-0.1.3.apk |
 | PDF Reader 0.1.2 (old name, old version) | pdfreader/PDF-Reader-0.1.2.apk |
 | PDF Reader 0.1.0 (old version) | pdfreader/PDF-Reader-0.1.0.apk |
-| CO-kids monitor 0.5.5 (the clock rings after a restart, before the PIN) | cokidsmonitor/CO-kids-monitor-0.5.5.apk |
+| CO-kids monitor 0.5.7 (How to use it in the settings) | cokidsmonitor/CO-kids-monitor-0.5.7.apk |
+| CO-kids monitor 0.5.5 (old version) | cokidsmonitor/CO-kids-monitor-0.5.5.apk |
 | CO-kids monitor 0.5.4 (new app card: allow, set limits or keep locked) | cokidsmonitor/CO-kids-monitor-0.5.4.apk |
 | CO-kids monitor 0.5.3 (Keep OPEN for each child until you lock it) | cokidsmonitor/CO-kids-monitor-0.5.3.apk |
 | CO-kids monitor 0.5.2 (new Today page, Lock in 15 min for one child or all) | cokidsmonitor/CO-kids-monitor-0.5.2.apk |
@@ -57,7 +61,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-kids monitor 0.3.0 (old version) | cokidsmonitor/CO-kids-monitor-0.3.0.apk |
 | CO-kids monitor 0.2.0 (old version) | cokidsmonitor/CO-kids-monitor-0.2.0.apk |
 | CO-kids monitor 0.1.0 (old version, one phone) | cokidsmonitor/CO-kids-monitor-0.1.0.apk |
-| CO-car scanner 0.4.1 (results in green, orange and red, insurance for every plate, all MOT tests with mileage and notes) | carscanner/CO-car-scanner-0.4.1.apk |
+| CO-car scanner 0.4.2 (How to use it in the settings) | carscanner/CO-car-scanner-0.4.2.apk |
+| CO-car scanner 0.4.1 (old version) | carscanner/CO-car-scanner-0.4.1.apk |
 | CO-car scanner 0.4.0 (old version) | carscanner/CO-car-scanner-0.4.0.apk |
 | CO-car scanner 0.3.0 (old version) | carscanner/CO-car-scanner-0.3.0.apk |
 | CO-car scanner 0.2.0 (old version) | carscanner/CO-car-scanner-0.2.0.apk |
