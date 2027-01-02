@@ -4,7 +4,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 
 | App | File |
 |---|---|
-| CO-Document Scanner 1.2.3 (now for Android 9 and newer, updates itself) | coscanner/CO-DocumentScanner-1.2.3.apk |
+| CO-Document Scanner 1.2.4 (Android 5.1 and newer, How to use it in the settings) | coscanner/CO-DocumentScanner-1.2.4.apk |
+| CO-Document Scanner 1.2.3 (old version) | coscanner/CO-DocumentScanner-1.2.3.apk |
 | CO-Document Scanner 1.2.2 (old version) | coscanner/CO-DocumentScanner-1.2.2.apk |
 | CO-Document Scanner 1.2.1 (old version) | coscanner/CO-DocumentScanner-1.2.1.apk |
 | CO-Document Scanner 1.2.0 (old version) | coscanner/CO-DocumentScanner-1.2.0.apk |
@@ -15,7 +16,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Downloader 1.1.6 (old version) | codownloader/CO-Downloader-1.1.6.apk |
 | CO-Downloader 1.1.5 (old version) | codownloader/CO-Downloader-1.1.5.apk |
 | CO-Downloader 1.1.4 (old version) | codownloader/CO-Downloader-1.1.4.apk |
-| CO-Warranty 0.3.5 (updates itself) | cowarranty/CO-Warranty-0.3.5.apk |
+| CO-Warranty 0.3.6 (Android 5.1 and newer, How to use it in the settings) | cowarranty/CO-Warranty-0.3.6.apk |
+| CO-Warranty 0.3.5 (old version) | cowarranty/CO-Warranty-0.3.5.apk |
 | CO-Warranty 0.3.4 (old version) | cowarranty/CO-Warranty-0.3.4.apk |
 | CO-Warranty 0.3.3 (old version) | cowarranty/CO-Warranty-0.3.3.apk |
 | CO-Warranty 0.3.2 (old version) | cowarranty/CO-Warranty-0.3.2.apk |
@@ -23,7 +25,8 @@ Android apps made by ThomaBros. Info and download buttons: https://thomabros.co.
 | CO-Warranty 0.3.0 (old version) | cowarranty/CO-Warranty-0.3.0.apk |
 | CO-Warranty 0.2.3 (old version) | cowarranty/CO-Warranty-0.2.3.apk |
 | CO-Warranty 0.2.0 (old version) | cowarranty/CO-Warranty-0.2.0.apk |
-| CO-Read it LOUD 0.3.4 (updates itself) | readittome/CO-Read-it-LOUD-0.3.4.apk |
+| CO-Read it LOUD 0.3.5 (Android 5.1 and newer, How to use it in the settings) | readittome/CO-Read-it-LOUD-0.3.5.apk |
+| CO-Read it LOUD 0.3.4 (old version) | readittome/CO-Read-it-LOUD-0.3.4.apk |
 | READ it to me LOUD 0.3.3 (old version) | readittome/ReadItToMeLoud-0.3.3.apk |
 | READ it to me LOUD 0.3.2 (old version) | readittome/ReadItToMeLoud-0.3.2.apk |
 | READ it to me LOUD 0.3.1 (old version) | readittome/ReadItToMeLoud-0.3.1.apk |
